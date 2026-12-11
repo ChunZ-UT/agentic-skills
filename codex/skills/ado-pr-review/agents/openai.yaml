@@ -1,0 +1,4 @@
+interface:
+  display_name: "ADO PR Review: Claude → Codex"
+  short_description: "Review others' ADO PRs with Claude, then Codex"
+  default_prompt: "Use $ado-pr-review to review active Azure DevOps PRs in this repository that I did not create, with Claude first and Codex second."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ADO Fix My PR Comments"
+  short_description: "Fix, reply to, and resolve comments on my ADO PRs"
+  default_prompt: "Use $ado-fix-my-pr-comments to fix review comments on my open Azure DevOps PRs, run Claude Code first and then Codex to verify and implement fixes, push them, reply in the threads, and resolve addressed comments."
